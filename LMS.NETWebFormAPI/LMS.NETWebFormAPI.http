@@ -1,0 +1,6 @@
+@LMS.NETWebFormAPI_HostAddress = http://localhost:5091
+
+GET {{LMS.NETWebFormAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
